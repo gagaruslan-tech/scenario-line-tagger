@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "Если используете модель в работе — сошлитесь на этот файл."
+title: "scenario-line-tagger: разметка строк сценария"
+abstract: >-
+  Дообученный ruBert-base, который проставляет тип каждой строке
+  русскоязычного сценария: сцена, действие, персонаж, ремарка, реплика, прочее.
+  Сцена кодируется целиком, метки строк декодируются совместно под грамматикой
+  сценария. Обучено на silver-разметке производственных сценариев.
+authors:
+  - family-names: "Paushu"
+    given-names: "Ruslan"
+version: 1.0.0
+date-released: "2026-12-01"
+license: Apache-2.0
+url: "https://github.com/gagaruslan-tech/scenario-line-tagger"
+repository-code: "https://github.com/gagaruslan-tech/scenario-line-tagger"
+keywords:
+  - nlp
+  - russian
+  - screenplay
+  - script-formatting
+  - token-classification
+  - sentence-classification
+  - rubert
+  - pytorch
+references:
+  - type: software
+    title: "ruBERT-base"
+    authors:
+      - name: "SberDevices / AI Forever"
+    url: "https://huggingface.co/ai-forever/ruBert-base"
+    license: Apache-2.0

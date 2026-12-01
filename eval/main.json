@@ -1,0 +1,213 @@
+{
+  "checkpoint": "models/scenario-line-tagger-fp16",
+  "val": "data/v2/val.jsonl",
+  "scenes": 4433,
+  "lines": 126255,
+  "device": "mps",
+  "seconds": 336.9,
+  "lines_per_second": 374.7,
+  "argmax": {
+    "macro_f1": 0.9823,
+    "macro_f1_present": 0.9823,
+    "classes_present": [
+      "SCENE",
+      "ACTION",
+      "CHARACTER",
+      "PARENTHETICAL",
+      "DIALOGUE",
+      "OTHER"
+    ],
+    "weighted_f1": 0.9716,
+    "accuracy": 0.9717,
+    "per_class": {
+      "SCENE": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 4424
+      },
+      "ACTION": {
+        "precision": 0.9579,
+        "recall": 0.9334,
+        "f1": 0.9455,
+        "support": 32857
+      },
+      "CHARACTER": {
+        "precision": 0.9741,
+        "recall": 0.9829,
+        "f1": 0.9785,
+        "support": 41915
+      },
+      "PARENTHETICAL": {
+        "precision": 0.9973,
+        "recall": 0.9998,
+        "f1": 0.9985,
+        "support": 4102
+      },
+      "DIALOGUE": {
+        "precision": 0.9744,
+        "recall": 0.9846,
+        "f1": 0.9795,
+        "support": 42897
+      },
+      "OTHER": {
+        "precision": 0.9836,
+        "recall": 1.0,
+        "f1": 0.9917,
+        "support": 60
+      }
+    },
+    "confusion": {
+      "SCENE": {
+        "SCENE": 4424,
+        "ACTION": 0,
+        "CHARACTER": 0,
+        "PARENTHETICAL": 0,
+        "DIALOGUE": 0,
+        "OTHER": 0
+      },
+      "ACTION": {
+        "SCENE": 0,
+        "ACTION": 30669,
+        "CHARACTER": 1090,
+        "PARENTHETICAL": 4,
+        "DIALOGUE": 1094,
+        "OTHER": 0
+      },
+      "CHARACTER": {
+        "SCENE": 0,
+        "ACTION": 699,
+        "CHARACTER": 41197,
+        "PARENTHETICAL": 1,
+        "DIALOGUE": 17,
+        "OTHER": 1
+      },
+      "PARENTHETICAL": {
+        "SCENE": 0,
+        "ACTION": 1,
+        "CHARACTER": 0,
+        "PARENTHETICAL": 4101,
+        "DIALOGUE": 0,
+        "OTHER": 0
+      },
+      "DIALOGUE": {
+        "SCENE": 0,
+        "ACTION": 648,
+        "CHARACTER": 6,
+        "PARENTHETICAL": 6,
+        "DIALOGUE": 42237,
+        "OTHER": 0
+      },
+      "OTHER": {
+        "SCENE": 0,
+        "ACTION": 0,
+        "CHARACTER": 0,
+        "PARENTHETICAL": 0,
+        "DIALOGUE": 0,
+        "OTHER": 60
+      }
+    }
+  },
+  "viterbi": {
+    "macro_f1": 0.9823,
+    "macro_f1_present": 0.9823,
+    "classes_present": [
+      "SCENE",
+      "ACTION",
+      "CHARACTER",
+      "PARENTHETICAL",
+      "DIALOGUE",
+      "OTHER"
+    ],
+    "weighted_f1": 0.9717,
+    "accuracy": 0.9718,
+    "per_class": {
+      "SCENE": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 4424
+      },
+      "ACTION": {
+        "precision": 0.958,
+        "recall": 0.9335,
+        "f1": 0.9456,
+        "support": 32857
+      },
+      "CHARACTER": {
+        "precision": 0.9748,
+        "recall": 0.9824,
+        "f1": 0.9786,
+        "support": 41915
+      },
+      "PARENTHETICAL": {
+        "precision": 0.9973,
+        "recall": 0.9998,
+        "f1": 0.9985,
+        "support": 4102
+      },
+      "DIALOGUE": {
+        "precision": 0.9737,
+        "recall": 0.9851,
+        "f1": 0.9794,
+        "support": 42897
+      },
+      "OTHER": {
+        "precision": 0.9836,
+        "recall": 1.0,
+        "f1": 0.9917,
+        "support": 60
+      }
+    },
+    "confusion": {
+      "SCENE": {
+        "SCENE": 4424,
+        "ACTION": 0,
+        "CHARACTER": 0,
+        "PARENTHETICAL": 0,
+        "DIALOGUE": 0,
+        "OTHER": 0
+      },
+      "ACTION": {
+        "SCENE": 0,
+        "ACTION": 30673,
+        "CHARACTER": 1059,
+        "PARENTHETICAL": 4,
+        "DIALOGUE": 1121,
+        "OTHER": 0
+      },
+      "CHARACTER": {
+        "SCENE": 0,
+        "ACTION": 717,
+        "CHARACTER": 41177,
+        "PARENTHETICAL": 1,
+        "DIALOGUE": 19,
+        "OTHER": 1
+      },
+      "PARENTHETICAL": {
+        "SCENE": 0,
+        "ACTION": 1,
+        "CHARACTER": 0,
+        "PARENTHETICAL": 4101,
+        "DIALOGUE": 0,
+        "OTHER": 0
+      },
+      "DIALOGUE": {
+        "SCENE": 0,
+        "ACTION": 628,
+        "CHARACTER": 7,
+        "PARENTHETICAL": 6,
+        "DIALOGUE": 42256,
+        "OTHER": 0
+      },
+      "OTHER": {
+        "SCENE": 0,
+        "ACTION": 0,
+        "CHARACTER": 0,
+        "PARENTHETICAL": 0,
+        "DIALOGUE": 0,
+        "OTHER": 60
+      }
+    }
+  }
+}

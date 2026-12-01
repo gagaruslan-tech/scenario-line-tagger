@@ -1,0 +1,37 @@
+# Локальные чекпоинты и корпус: в репозиторий идёт только обвязка опубликованной
+# модели (конфиг, токенизатор, голова), а веса качаются с Hugging Face
+models/*
+!models/scenario-line-tagger-fp16/
+!models/scenario-line-tagger-fp16/config.json
+!models/scenario-line-tagger-fp16/tokenizer.json
+!models/scenario-line-tagger-fp16/tokenizer_config.json
+!models/scenario-line-tagger-fp16/head.pt
+models/scenario-line-tagger-fp16/model.safetensors
+data/
+*.tgz
+*.tar.gz
+
+# Кеши и окружения
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv*/
+venv/
+
+# macOS и редакторы
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Вне этого репозитория: разбор режиссёрских сценариев и сервис эмбеддингов
+analyze_director_corpus.py
+extract_director_corpus.py
+inspect_docx.py
+integration/embed_service.py
+
+# Промежуточные отчёты; публикуется только eval/main.*
+eval/*.json
+eval/*.md
+!eval/main.json
+!eval/main.md
